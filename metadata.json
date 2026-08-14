@@ -1,0 +1,6 @@
+{
+  "name": "Moonnote",
+  "description": "Modern cross-platform note taking application with card styling, rich formatting, folders, interactive checklists, sketch canvas, and audio memos.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
